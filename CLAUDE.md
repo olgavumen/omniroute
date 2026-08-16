@@ -16,8 +16,8 @@ isolation". Claude-Code-specific points:
 - Confirm the base branch with the operator via `AskUserQuestion` (Hard Rule #19) unless they
   already told you.
 - Prefer the native `EnterWorktree` tool — it already creates worktrees under
-  `.claude/worktrees/` (the canonical path). Create the worktree with the documented `git
-worktree add` command, then call `EnterWorktree` with its `path`.
+  `.claude/worktrees/` (the canonical path). Create the worktree with the documented
+  `git worktree add` command, then call `EnterWorktree` with its `path`.
 
 ## Cross-session safety — Claude Code specifics
 
